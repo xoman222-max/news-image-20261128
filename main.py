@@ -817,9 +817,6 @@ def main():
     path = os.path.join(out_dir, "entry.png")
     size = write_png(path, cv)
     print("wrote", path, size, "bytes", cv.w, "x", cv.h)
-    # also drop a copy next to main.py for the repo
-    here = os.path.dirname(os.path.abspath(__file__))
-    write_png(os.path.join(here, "entry.png"), cv)
 
 
 if __name__ == "__main__":
